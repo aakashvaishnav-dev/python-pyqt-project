@@ -1,0 +1,10 @@
+<RCC>
+  <qresource prefix="images">
+    <file>images/artboard.png</file>
+    <file>images/download.png</file>
+    <file>images/erase.ico</file>
+    <file>images/erase.png</file>
+    <file>images/paintBrush.png</file>
+    <file>images/picture.png</file>
+  </qresource>
+</RCC>
